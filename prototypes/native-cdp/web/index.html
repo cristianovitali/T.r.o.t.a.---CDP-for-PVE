@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Console di replica · Proxmox</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <strong>Console di replica</strong>
+    <span>Proxmox</span>
+    <span id="environment">Demo</span>
+  </header>
+  <div class="workspace">
+    <nav aria-label="Sezioni">
+      <h2>Protezione</h2>
+      <button type="button" data-view="groups" aria-current="page">Gruppi di consistenza</button>
+      <button type="button" data-view="topology">Sorgente e copia</button>
+      <h2>Ripristino</h2>
+      <button type="button" data-view="journal">Journal e punti di ripristino</button>
+    </nav>
+    <main>
+      <header class="view-header">
+        <h1 id="title">Gruppi di consistenza</h1>
+        <button type="button" id="refresh" hidden>Aggiorna</button>
+      </header>
+      <p id="notice" role="status">Dati dimostrativi.</p>
+      <div id="view"></div>
+      <noscript>Abilita JavaScript per visualizzare la console.</noscript>
+    </main>
+  </div>
+</body>
+</html>

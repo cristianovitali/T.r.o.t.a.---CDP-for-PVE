@@ -1,0 +1,26 @@
+# Proprietary/vendor artifacts and appliance images
+*.vib
+*.ova
+*.ovf
+*.vmdk
+*.qcow2
+*.vhd
+*.vhdx
+*.vdi
+*.iso
+*.img
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.p12
+*.pfx
+*.lic
+*.license
+*.env
+.env.*
+secrets/
+artifacts/
+captures/
+private/
+*.log
